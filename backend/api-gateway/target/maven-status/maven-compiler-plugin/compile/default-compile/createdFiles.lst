@@ -1,0 +1,5 @@
+com\onlineshop\gateway\GatewayApplication.class
+com\onlineshop\gateway\AuthenticationFilter.class
+com\onlineshop\gateway\config\WebConfig.class
+com\onlineshop\gateway\util\JwtUtil.class
+com\onlineshop\gateway\AuthenticationFilter$Config.class
